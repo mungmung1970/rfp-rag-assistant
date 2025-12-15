@@ -37,6 +37,7 @@ rfp-rag-assistant/
 ├── 📂 notebooks/               # 데이터 탐색(EDA) 및 모델 실험용 노트북(담당: 개별)
 ├── 📂 metadata/                # Vector DB 메타데이터 구조 정의(담당: 박지원, 서민경)
 ├── 📂 src/                     # RAG 시스템 핵심 소스 코드
+│    └── main.py                
 │    └── config.py               # 설정 파라미터 (오민경)
 │    └── 📂 data/               # Vector DB(박지원, 서민경)
 │    │    └── chroma_db          
